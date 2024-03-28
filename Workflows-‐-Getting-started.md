@@ -43,6 +43,103 @@ curl -X GET https://api.kangaroorewards.com/workflow-main-actions \
 
 Replace <access_token> and <X-Application-Key> with your actual access token and application key.
 
+Example response:
+
+```json
+{
+    "data": [
+        {
+            "id": 1,
+            "action_name": "Email"
+        },
+        {
+            "id": 2,
+            "action_name": "Send SMS"
+        },
+        {
+            "id": 3,
+            "action_name": "Reward Points"
+        },
+        {
+            "id": 4,
+            "action_name": "Wait"
+        }
+    ]
+}
+```
+
+## List All Main Triggers
+
+Once you have your access token, you can use it to list all main triggers. Here's an example:
+
+```
+curl -X GET https://api.kangaroorewards.com/workflow-main-triggers\
+-H "Authorization: Bearer <access_token>" \
+-H "X-Application-Key: <X-Application-Key>" \
+-H "Accept: application/vnd.kangaroorewards.api.v1+json;" \
+-H "Content-Type: application/json"
+```
+
+Replace <access_token> and <X-Application-Key> with your actual access token and application key.
+
+Example response:
+
+```json
+{
+  "data": [
+    {
+      "id": 1,
+      "trigger_name": "Created Account",
+      "conditions": [
+        {
+          "id": 1,
+          "type": "list",
+          "label": "Branch",
+          "url": "https://api.kangaroorewards.com/branches?include=virtual_branch",
+          "relations": null
+        },
+        {
+          "id": 2,
+          "type": "list",
+          "label": "Specific Day",
+          "url": null,
+          "relations": [
+            {
+              "label": "Monday",
+              "value": 1
+            },
+            {
+              "label": "Tuesday",
+              "value": 2
+            },
+            {
+              "label": "Wednesday",
+              "value": 3
+            },
+            {
+              "label": "Thursday",
+              "value": 4
+            },
+            {
+              "label": "Friday",
+              "value": 5
+            },
+            {
+              "label": "Saturday",
+              "value": 6
+            },
+            {
+              "label": "Sunday",
+              "value": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
 ## List All Workflows
 
 You can also list all workflows using your access token. Here's an example:
