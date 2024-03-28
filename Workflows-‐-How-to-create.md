@@ -79,7 +79,9 @@ Remember to replace the entity_id with the actual ID of the email template you w
 
 That's it! You've now created a workflow with Kangaroo Rewards API.
 
-Example of a Wait action:
+## Examples
+
+### Example of a delay type action:
 
 ```
 {
