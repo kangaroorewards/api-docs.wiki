@@ -38,8 +38,6 @@ curl -v -X POST https://api.kangaroorewards.com/oauth/token \
 
 Once you have the access token, you can start making API calls. Here's an example of how to create a workflow:
 
-When adding an action to the workflow, it is necessary to generate a unique temporary ID and assign the parent ID for that action. The temporary ID could be an auto-incremented number unique to that workflow. The initial action will possess `temp_id = 1` and `parent = null`, with subsequent actions incrementing the `temp_id` by 1 and assigning the parent ID accordingly (e.g., `temp_id = 2`, `parent = 1` for the second action, and so forth).
-
 ```
 curl -X POST https://api.kangaroorewards.com/workflows \
 -H "Authorization: Bearer <access_token>" \
@@ -76,6 +74,8 @@ curl -X POST https://api.kangaroorewards.com/workflows \
 In this example, replace <access_token> with the actual access token you received in step 2. This will create a new workflow that sends an email when a new customer is created.
 
 Remember to replace the entity_id with the actual ID of the email template you want to use.
+
+When adding an action to the workflow, it is necessary to generate a unique temporary ID and assign the parent ID for that action. The temporary ID could be an auto-incremented number unique to that workflow. The initial action will possess `temp_id = 1` and `parent = null`, with subsequent actions incrementing the `temp_id` by 1 and assigning the parent ID accordingly (e.g., `temp_id = 2`, `parent = 1` for the second action, and so forth).
 
 That's it! You've now created a workflow with Kangaroo Rewards API.
 
