@@ -4,7 +4,7 @@ Creating a workflow with Kangaroo Rewards API involves several steps. Here's a s
 
 Before you can start making API calls, you need to register an app with Kangaroo Rewards. Here's how to do it:
 
-- Go to the Developer Portal.
+- Go to the [Developer Portal](https://api.kangaroorewards.com/developers/register) and register or login.
 - Click on the “Register a new Application” button.
 - Fill in the required fields such as Application name, Authorization callback URL, and Application description.
 - Once the application is created, it will have a Client ID and Client Secret associated with it. Keep these safe as you'll need them for making API calls.
@@ -76,3 +76,5 @@ In this example, replace <access_token> with the actual access token you receive
 Remember to replace the entity_id with the actual ID of the email template you want to use.
 
 That's it! You've now created a workflow with Kangaroo Rewards API.
+
+[Workflows API Reference](https://api.kangaroorewards.com/docs/business.html#workflows)
