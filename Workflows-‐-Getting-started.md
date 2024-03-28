@@ -154,7 +154,7 @@ curl -X GET https://api.kangaroorewards.com/workflows?include=triggers,actions \
 
 Again, replace <access_token> and <X-Application-Key> with your actual access token and application key.
 
-## Create a New Workflow
+## Create a Workflow
 
 You can create a new workflow by sending a POST request to the API. Here's an example:
 
@@ -207,3 +207,4 @@ curl -X POST https://api.kangaroorewards.com/workflows \
 }'
 ```
 
+[API Reference](https://api.kangaroorewards.com/docs/business.html#workflow-main-triggers)
