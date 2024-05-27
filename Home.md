@@ -1,7 +1,15 @@
 
 ## Before you begin
 
-You will need to have a Developer and Business Admin credentials. If you don't have one, you can get one by going to [Kangaroo Rewards for Developers](https://api.kangaroorewards.com/developers/register/) and signing up for free.
+* Create a Developer Account. If you don't have one, you can get one by going to [Kangaroo Rewards for Developers](https://api.kangaroorewards.com/developers/register/) and signing up for free. Create an OAuth application and sign the API agreement. Once that is done, contact Kangaroo Support to approve the application(s).
+* Create a Business Account. Please contact [Kangaroo Support](mailto:support@kangaroorewards.com) to create one and also request the X-Application-Key for that account.
+* Employee. We recommend creating an employee specifically for API access, or use the main business admin's credentials to access the API. Please refer to [Add a new employee](https://support.kangaroorewards.com/knowledge/how-to-add-a-new-employee)
+
+Once you have a business account, X-Application-Key, and an employee with an email and password set up, you can start creating customers through the API, and they will automatically appear in the business portal.
+
+Obtain an Access Token for that employee ([Authentication](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)) that will be used to make authenticated API requests. The token will expire and should be regularly refreshed.
+
+The employee you authenticate with (specifically the Access Token) and the X-Application-Key define the business under which the customers will be created.
 
 [Developers Portal](https://api.kangaroorewards.com/developers/login) 
 
