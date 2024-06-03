@@ -17,6 +17,12 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 
 [API Reference](https://api.kangaroorewards.com/docs/business.html)
 
+## Register an App with Kangaroo Rewards
+[Build Your First App](https://api.kangaroorewards.com/docs/business.html#header-build-your-first-app-following-these-steps)
+
+## Implement Authentication
+[Implement Authentication](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)
+
 ## Workflows
 
 [Getting-started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
