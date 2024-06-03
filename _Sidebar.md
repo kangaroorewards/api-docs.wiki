@@ -1,5 +1,5 @@
 [Home](https://github.com/kangaroorewards/api-docs/wiki)
 * [Before you begin](https://github.com/kangaroorewards/api-docs/wiki#before-you-begin)
 * [Workflows](https://github.com/kangaroorewards/api-docs/wiki#workflows)
-  * [Workflows ‐ Getting started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
-  * [Workflows ‐ How to create](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-How-to-create)
+  * [Getting started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
+  * [How to create](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-How-to-create)
