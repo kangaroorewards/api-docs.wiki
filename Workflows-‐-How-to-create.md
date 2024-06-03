@@ -54,7 +54,7 @@ curl -X POST https://api.kangaroorewards.com/workflows \
 This is a simple workflow with one trigger and one action.
 
 > **Note**: 
-> Replace `<access_token>` with the actual access token. This request creates a new workflow that sends an email when a specific > event occurs.
+> Replace `<access_token>` with the actual access token. This request creates a new workflow that sends an email when a specific event occurs.
 > Replace `entity_id` with the actual ID of the email template you want to use.
 
 **Workflow Actions**:
