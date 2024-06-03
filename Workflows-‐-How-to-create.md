@@ -9,63 +9,15 @@ Creating a workflow with Kangaroo Rewards API involves several steps. This tutor
 * Basic understanding of APIs and HTTP requests.
 * A registered business account with Kangaroo Rewards.
 * An API client like Postman or cURL installed.
+* [An OAuth2 App registered with Kangaroo Rewards](https://github.com/kangaroorewards/api-docs/wiki/Register-an-app-with-Kangaroo-Rewards)
+* [A valid Access Token](https://github.com/kangaroorewards/api-docs/wiki/Implement-authentication)
 
-## 1. Register an App with Kangaroo Rewards
+## Creating a Workflow
 
-Before making API calls, you need to register an app with Kangaroo Rewards. Follow these steps:
+### 1. Authentication
+Get an access token or refresh an existing one as explained [here](https://github.com/kangaroorewards/api-docs/wiki/Implement-authentication). With the access token, you can start making API calls.
 
-* **Go to the [Developer Portal](https://api.kangaroorewards.com/developers/register)** and register or login.
-* **Register a New Application:**
-  * Click on the “Register a new Application” button.
-  * Fill in the required fields such as Application name, Authorization callback URL, and Application description.
-* **Get Client ID and Client Secret:** After creating the application, you'll receive a Client ID and Client Secret. Keep these safe as you'll need them for making API calls.
-* **Approval:** Contact Kangaroo Rewards Support and wait for your application to be approved.
-
-## 2. Implement Authentication
-
-Kangaroo Rewards API uses OAuth 2.0 for authentication. Follow these steps to implement it:
-
-1. **Redirect User for Authorization**: Redirect the user to the Kangaroo Rewards authorization URL (`https://api.kangaroorewards.com/oauth/authorize`) with query parameters indicating the required access:
-- `client_id` - Client ID obtained in the previous step. Ex: `12345`
-- `redirect_uri` - Redirect URI set in the previous step. Ex: `https://example.com/callback`
-- `response_type` - Must be the work `code`
-- `scope` - Ex: `admin`
-2. **User Login and Approval**: The employee (business admin) logs in and approves the client.
-3. **Receive Authorization Code**: If the user approves, they will be redirected back to your app with an authorization code.
-4. **Exchange Authorization Code for Access Token**: Send a POST request to the authorization server to exchange the authorization code for an access token.
-
-### An example URL
-```
-https://api.kangaroorewards.com/oauth/authorize?client_id=12345
-&redirect_uri=https://example.com/callback
-&response_type=code
-&scope=admin
-```
-
-### Requesting an Access Token with cURL
-
-```bash
-curl -v -X POST https://api.kangaroorewards.com/oauth/token \
--H "Accept: application/x-www-form-urlencoded" \
--H "Content-Type: application/x-www-form-urlencoded" \
--H "X-Application-Key: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9..." \
--d "grant_type=authorization_code \
-&code=def502009ac5c81 \
-&client_id=123456789 \
-&client_secret=8fysa8dfds9fj283 \
-&redirect_uri=https://example.com/callback \
-&scope=admin"
-```
-
-Replace the placeholders with your actual Client ID, Client Secret, authorization code, and redirect URI.
-
-For other types of authentication please refer to [API reference](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)
-
-## 3. Creating a Workflow
-
-With the access token, you can start making API calls. Here’s how to create a workflow:
-
-### Creating a Workflow with cURL
+### 2. Make a request to the API endpoint using cURL
 
 ```bash
 curl -X POST https://api.kangaroorewards.com/workflows \
@@ -102,11 +54,13 @@ curl -X POST https://api.kangaroorewards.com/workflows \
 This is a simple workflow with one trigger and one action.
 
 > **Note**: 
-> Replace `<access_token>` with the actual access token you received in step 3. This request creates a new workflow that sends an email when a specific > event occurs.
+> Replace `<access_token>` with the actual access token. This request creates a new workflow that sends an email when a specific > event occurs.
 > Replace `entity_id` with the actual ID of the email template you want to use.
 
 **Workflow Actions**:
 When adding an action to the workflow, it is necessary to generate a unique temporary ID and assign the parent ID for that action. The temporary ID could be an auto-incremented number unique to that workflow. The initial action will possess `temp_id = 1` and `parent = null`, with subsequent actions incrementing the `temp_id` by 1 and assigning the parent ID accordingly (e.g., `temp_id = 2`, `parent = 1` for the second action, and so forth).
+
+### 3. Handle the response appropriately in your code.
 
 ## Conclusion
 
