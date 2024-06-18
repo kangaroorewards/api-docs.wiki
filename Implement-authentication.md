@@ -49,6 +49,8 @@ Ensure that you are using the correct flow based on the configured Grant Type fo
 
 * **Invalid Client Credentials**: Another possible cause of a 400 error is the use of invalid client credentials (client ID and client secret). Double-check that you are using the correct client ID and client secret, and that they have been correctly configured in your application.
 
+* **Invalid User Credentials**: When getting the following error message: "The user credentials were incorrect" it means the username/email or password provided are incorrect. Double-check that the username or password values you entered are correct.
+
 * **Scope Issues**: The 400 error can also occur if the requested scopes are not valid or are not granted to the OAuth client. Ensure that the scopes you are requesting are correctly defined and that the OAuth client has been granted the necessary permissions.
 
 * **Redirect URI Mismatch**: If the redirect URI used in your application does not match the one configured for the OAuth client, you may encounter a 400 error. Verify that the redirect URI in your application matches the one registered in the OAuth provider's settings (Developer Portal).
