@@ -116,10 +116,10 @@ For more info please refer to [API reference](https://api.kangaroorewards.com/do
 The OAuth2 Password Credentials flow allows your application to obtain an access token by exchanging a user's username and password directly. This flow is suitable for trusted applications where the client can securely handle user credentials. In this tutorial, we will demonstrate how to implement the Password Credentials flow step by step.
 
 ### Step 1: Register Your Application
-See Authorization Code Flow [Step 1](https://github.com/kangaroorewards/api-docs/wiki/How-to-Implement-OAuth2-Authentication/#step-1-register-your-application)
+See Authorization Code Flow [Step 1](#step-1-register-your-application)
 
 ### Step 2: Get your app approved
-See Authorization Code Flow [Step 2](https://github.com/kangaroorewards/api-docs/wiki/How-to-Implement-OAuth2-Authentication/#step-2-get-your-app-approved)
+See Authorization Code Flow [Step 2](#step-2-get-your-app-approved)
 
 ### Step 3: Request an Access Token
 
