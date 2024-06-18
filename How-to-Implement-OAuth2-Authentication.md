@@ -189,6 +189,10 @@ The response will contain the requested resource data. Ensure your application p
 
 For more info please refer to [API reference](https://api.kangaroorewards.com/docs/business.html#header-oauth-password-credentials-grant)
 
+## Conclusion
+
+In this tutorial, you learned how to implement the OAuth2 Password Credentials and Authorization Code flow by obtaining an access token using a user's credentials and making authenticated API calls.
+
 ## Best Practices
 
 * **Secure Your Client Credentials**: Never expose your client ID and client secret in client-side code or public repositories.
@@ -219,7 +223,7 @@ Ensure that you are using the correct flow based on the configured Grant Type fo
 
 * **Unauthorized**: Ensure the access token is included in the Authorization header is correct and has not expired.
 
-# Resources
+# Additional Resources
 
 [Kangaroo Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)
 
