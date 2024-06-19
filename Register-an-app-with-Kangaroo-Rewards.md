@@ -1,9 +1,9 @@
 # How to Register an OAuth2 App with Kangaroo Rewards
 
-In this tutorial, we will walk you through the process of registering an OAuth2 application with the Kangaroo Rewards API. Registering an OAuth2 app is essential for enabling secure and authorized access to the API's features and functionalities.
+In this tutorial, we will walk you through the process of registering an OAuth2 application within the Kangaroo Rewards Developer Portal. Registering an OAuth2 app is essential for enabling secure and authorized access to the API's features and functionalities.
 
 **Objective:**
-Learn how to register an OAuth2 application with the Kangaroo Rewards API to enable secure API interactions and obtain a client ID and client secret.
+Learn how to register an OAuth2 application with Kangaroo Rewards to enable secure API interactions and obtain a client ID and client secret.
 
 **Prerequisites:**
 - A registered business account with Kangaroo Rewards.
