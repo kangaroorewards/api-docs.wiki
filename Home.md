@@ -21,7 +21,10 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 [Register an App with Kangaroo Rewards](https://github.com/kangaroorewards/api-docs/wiki/Register-an-app-with-Kangaroo-Rewards)
 
 ## Implement Authentication
-[Implement Authentication](https://github.com/kangaroorewards/api-docs/wiki/Implement-authentication)
+[Implement Authentication](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
+
+## Customer Consent
+[Manage Consent](https://github.com/kangaroorewards/api-docs/wiki/Customer-Consent)
 
 ## Workflows
 
