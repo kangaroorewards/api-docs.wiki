@@ -17,10 +17,10 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 
 [API Reference](https://api.kangaroorewards.com/docs/business.html)
 
-## Register an App
+## OAuth2 App
 [Register an App with Kangaroo Rewards](https://github.com/kangaroorewards/api-docs/wiki/Register-an-app-with-Kangaroo-Rewards)
 
-## Implement Authentication
+## Authentication
 [Implement Authentication](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 
 ## Customer Consent
