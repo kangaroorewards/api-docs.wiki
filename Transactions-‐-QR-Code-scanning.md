@@ -83,6 +83,7 @@ In this tutorial, we covered how to create transactions based on QR code scannin
 - Ensure the QR code information is correctly encrypted, decoded and formatted before sending the API request.
 - Handle API responses and errors appropriately to manage failed requests.
 - Securely store your API keys and avoid exposing them in your code or public repositories.
+- Optimize your API usage by minimizing the number of requests and handling rate limits.
 - Comply with the QR code encoding limitations.
 
 ## Additional Resources
