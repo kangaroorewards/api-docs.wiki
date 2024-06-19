@@ -5,6 +5,8 @@
 * [Customers](https://github.com/kangaroorewards/api-docs/wiki#customers)
   * [Customer Consent](https://github.com/kangaroorewards/api-docs/wiki/Customers-%E2%80%90-Customer-Consent)
   * [Delete a Customer](https://github.com/kangaroorewards/api-docs/wiki/Customers-%E2%80%90-Delete-a-Customer)
+* [Transactions](https://github.com/kangaroorewards/api-docs/wiki#transactions)
+  * [QR Code Transaction](https://github.com/kangaroorewards/api-docs/wiki/Transactions-%E2%80%90-QR-Code-scanning)
 * [Workflows](https://github.com/kangaroorewards/api-docs/wiki#workflows)
   * [Getting Started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
   * [How to Create](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-How-to-create)
