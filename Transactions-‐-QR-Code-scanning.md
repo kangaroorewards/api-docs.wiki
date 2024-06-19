@@ -94,5 +94,6 @@ In this tutorial, we covered how to create transactions based on QR code scannin
 
 ## Troubleshooting
 - Verify that the encrypted QR code information is correctly obtained and formatted.
-- Ensure your Access Token is correct, has not expired, and has the necessary permissions.
+- Ensure your Access Token is correct, has not expired, and has the necessary permissions (401 Unauthorized error).
+- For 400 Bad Request errors, check if the `qr_code_info` parameter is correctly decoded.
 - Review the error messages returned by the API for clues on what went wrong.
