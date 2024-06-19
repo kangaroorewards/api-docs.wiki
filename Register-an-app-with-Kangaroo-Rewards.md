@@ -34,6 +34,22 @@ Provide the necessary details about your application.
 * **Authorization callback URL:** Enter the URI to which the API will redirect after authentication. Ensure these URL is correct and secure.
 * **Description:** Optionally, provide a description of your application and its purpose.
 
+> IMPORTANT
+>
+> OAuth2 is a powerful authorization framework that provides several grant types, each designed for specific use cases. Understanding these grant types and their appropriate use cases is essential for implementing secure and effective authentication mechanisms. Here are the currently supported OAuth2 grant types in Kangaroo Rewards API and when to use each.
+>
+> - **Authorization Code Grant**
+The Authorization Code grant is the most commonly used OAuth2 flow. It involves an intermediary step where an authorization code is obtained and then exchanged for an access token. It usually requires a web server and it involves redirecting the user to a URL in a browser.
+>
+> Use Case: This flow is ideal for server-side applications where the client can securely handle secret keys. It is widely used for web applications where the client can securely store the client secret.
+>
+> - **Password Credentials Grant**
+The Password Credentials grant type allows the client to obtain an access token by directly using the user's credentials (employee or business admin).
+>
+> Use Case: This flow is suitable for trusted applications where the client can securely handle and protect the user's credentials. It is typically used in first-party applications, Point of Sale (POS) Systems or mobile apps.
+>
+> `Ensure that you are using the correct flow based on the configured Grant Type for your OAuth client.`
+
 ### Step 4: Submit the Registration Form
 
 After filling in the required details, submit the registration form.
@@ -100,6 +116,11 @@ By following these steps, you can successfully register an OAuth2 application wi
 - [Securely Using OAuth2](https://tools.ietf.org/html/rfc6819)
 
 ## Troubleshooting
+- Incorrect Authentication Flow. A common issue is using the wrong authentication flow for the OAuth client.
+  - If the OAuth client's Grant Type is set to Authorization Code in the developer portal, you should implement the [OAuth - Web Application Flow](https://api.kangaroorewards.com/docs/business.html#header-oauth-web-application-flow). This flow is typically used for web applications where the client can securely store the client secret and it involves a redirect.
+   - If the OAuth client's Grant Type is set to Password Grant, you should implement the [Password Credentials Grant Flow](https://api.kangaroorewards.com/docs/business.html#header-oauth-password-credentials-grant). This flow is used for trusted applications, such as native mobile apps or backend services, where the client can securely store the client credentials.
+
+Ensure that you are using the correct flow based on the configured Grant Type for your OAuth client.
 - Ensure the redirect URIs match exactly what you registered.
 - Double-check your Client ID and Client Secret for any typos.
 - Review the error messages from the API to understand and resolve issues.
