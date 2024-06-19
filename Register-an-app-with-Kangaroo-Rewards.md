@@ -1,11 +1,101 @@
+# How to Register an OAuth2 App with Kangaroo Rewards API
 
-Before making API calls, you need to register an app with Kangaroo Rewards. Follow these steps:
+In this tutorial, we will walk you through the process of registering an OAuth2 application with the Kangaroo Rewards API. Registering an OAuth2 app is essential for enabling secure and authorized access to the API's features and functionalities.
 
-* **Go to the [Developer Portal](https://api.kangaroorewards.com/developers/register)** and register or login.
-* **Register a New Application:**
-  * Click on the “Register a new Application” button.
-  * Fill in the required fields such as Application name, Authorization callback URL, and Application description.
-* **Get Client ID and Client Secret:** After creating the application, you'll receive a Client ID and Client Secret. Keep these safe as you'll need them for making API calls.
-* **Approval:** Contact Kangaroo Rewards Support and wait for your application to be approved.
+**Objective:**
+Learn how to register an OAuth2 application with the Kangaroo Rewards API to enable secure API interactions and obtain a client ID and client secret.
 
-[More info](https://api.kangaroorewards.com/docs/business.html#header-build-your-first-app-following-these-steps)
+**Prerequisites:**
+- A registered business account with Kangaroo Rewards.
+- Basic understanding of OAuth2 and API authentication.
+
+## Step-by-Step Instructions
+
+### Step 1: Access the Kangaroo Rewards Developer Portal
+
+First, navigate to the Developer Portal and register or log in to your Kangaroo Rewards developer account.
+
+- Open your web browser and go to the [Developer Portal](https://api.kangaroorewards.com/developers/register).
+- Register or Log in with your developer account credentials.
+
+### Step 2: Navigate to the OAuth2 App Registration Page
+
+Once logged in, find the section for managing OAuth2 applications.
+
+1. Click on "Applications" in the navigation menu.
+2. Select "Register a new application" to start the registration process.
+
+### Step 3: Fill in the App Registration Form
+
+Provide the necessary details about your application.
+
+* **Application Name:** Enter a name for your application. This should be a unique identifier for your app, something users will recognize and trust.
+* **Grant Type:** Select the desired grant type depending on the authentication flow you would like to implement.
+* **Authorization callback URL:** Enter the URI to which the API will redirect after authentication. Ensure these URL is correct and secure.
+* **Description:** Optionally, provide a description of your application and its purpose.
+
+### Step 4: Submit the Registration Form
+
+After filling in the required details, submit the registration form.
+
+1. Review the information to ensure accuracy.
+2. Click "Register Application" to complete the registration.
+
+### Step 5: Retrieve Client ID and Client Secret
+
+Upon successful registration, you will be provided with a Client ID and Client Secret. These are crucial for the OAuth2 flow.
+
+* **Client ID:** This is a public identifier for your app.
+* **Client Secret:** This is a confidential secret used to authenticate your app. Store it securely and do not expose it in your code or share with anyone.
+
+### Step 6: Get Your Application Approved
+
+Contact Kangaroo Rewards support to get your application approved, providing the application name or Application Client ID (never share the client secret). Also ask for the X-Application-Key for the registered business.
+
+An API agreement must be signed before using the API.
+
+### Step 7: Configure Your Application
+
+Use the Client ID and Client Secret to configure your application for OAuth2 authentication.
+
+1. Add the Client ID and Client Secret to your application's configuration file or environment (.env) file.
+2. Implement the OAuth2 flow in your application. This typically involves redirecting users to the authorization URL, obtaining an authorization code, and exchanging it for an access token.
+
+### Step 8: Test the OAuth2 Flow
+
+Ensure everything is set up correctly by testing the OAuth2 authentication flow.
+
+1. Redirect users to the authorization URL:
+   ```bash
+   https://api.kangaroorewards.com/oauth/authorize?response_type=code&client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI&scope=YOUR_SCOPES
+   ```
+2. After users authenticate and authorize your app, they will be redirected to the specified redirect URI with an authorization code.
+3. Exchange the authorization code for an access token:
+   ```bash
+   curl -X POST "https://api.kangaroorewards.com/oauth/token" \
+   -d "client_id=YOUR_CLIENT_ID" \
+   -d "client_secret=YOUR_CLIENT_SECRET" \
+   -d "code=AUTHORIZATION_CODE" \
+   -d "grant_type=authorization_code" \
+   -d "redirect_uri=YOUR_REDIRECT_URI"
+   ```
+
+## Conclusion
+
+By following these steps, you can successfully register an OAuth2 application with the Kangaroo Rewards API. This enables secure and authorized access to the API, allowing your application to interact with Kangaroo Rewards' API seamlessly.
+
+## Best Practices
+- Store your Client Secret securely and never expose it in your code or public repositories.
+- Use HTTPS for all redirect URIs to ensure secure communication.
+- Regularly review and update your application's permissions and scopes to maintain security.
+
+## Additional Resources
+- [Kangaroo Rewards API Reference](https://api.kangaroorewards.com/docs/business.html)
+- [Build Your First App](https://api.kangaroorewards.com/docs/business.html#header-build-your-first-app-following-these-steps)
+- [OAuth2 Overview](https://oauth.net/2/)
+- [Securely Using OAuth2](https://tools.ietf.org/html/rfc6819)
+
+## Troubleshooting
+- Ensure the redirect URIs match exactly what you registered.
+- Double-check your Client ID and Client Secret for any typos.
+- Review the error messages from the API to understand and resolve issues.
