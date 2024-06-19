@@ -43,16 +43,17 @@ After filling in the required details, submit the registration form.
 
 ### Step 5: Retrieve Client ID and Client Secret
 
-Upon successful registration, you will be provided with a Client ID and Client Secret. These are crucial for the OAuth2 flow.
+Upon successful registration, you will be provided with a Client ID and Client Secret. These are essential for the OAuth2 flow.
 
 * **Client ID:** This is a public identifier for your app.
 * **Client Secret:** This is a confidential secret used to authenticate your app. Store it securely and do not expose it in your code or share with anyone.
 
 ### Step 6: Get Your Application Approved
 
-Contact Kangaroo Rewards support to get your application approved, providing the application name or Application Client ID (never share the client secret). Also ask for the X-Application-Key for the registered business.
+Contact Kangaroo Rewards support to get your application approved, providing the application name or Application Client ID (never share the client secret). Also ask for the X-Application-Key for your registered business.
 
-An API agreement must be signed before using the API.
+> NOTE:
+> An API agreement must be signed and your application **approved** before using the API.
 
 ### Step 7: Configure Your Application
 
@@ -67,18 +68,21 @@ Ensure everything is set up correctly by testing the OAuth2 authentication flow.
 
 1. Redirect users to the authorization URL:
    ```bash
-   https://api.kangaroorewards.com/oauth/authorize?response_type=code&client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI&scope=YOUR_SCOPES
+   https://api.kangaroorewards.com/oauth/authorize?client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI&response_type=code&scope=admin
    ```
 2. After users authenticate and authorize your app, they will be redirected to the specified redirect URI with an authorization code.
 3. Exchange the authorization code for an access token:
    ```bash
-   curl -X POST "https://api.kangaroorewards.com/oauth/token" \
-   -d "client_id=YOUR_CLIENT_ID" \
-   -d "client_secret=YOUR_CLIENT_SECRET" \
-   -d "code=AUTHORIZATION_CODE" \
-   -d "grant_type=authorization_code" \
-   -d "redirect_uri=YOUR_REDIRECT_URI"
-   ```
+   curl -v -X POST https://api.kangaroorewards.com/oauth/token \
+   -H "Accept: application/x-www-form-urlencoded" \
+   -H "Content-Type: application/x-www-form-urlencoded" \
+   -H "X-Application-Key: YOUR_APPLICATION_KEY." \
+   -d "grant_type=authorization_code \
+        &code=AUTHORIZATION_CODE\
+        &client_id=YOUR_CLIENT_ID\
+        &client_secret=YOUR_CLIENT_SECRET\
+        &redirect_uri=YOUR_REDIRECT_URI \
+        &scope=admin"
 
 ## Conclusion
 
