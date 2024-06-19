@@ -1,5 +1,6 @@
 [Home](https://github.com/kangaroorewards/api-docs/wiki)
 * [Before you begin](https://github.com/kangaroorewards/api-docs/wiki#before-you-begin)
+* [Create an App](https://github.com/kangaroorewards/api-docs/wiki/Register-an-app-with-Kangaroo-Rewards)
 * [Implement Authentication](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 * [Customer Consent](https://github.com/kangaroorewards/api-docs/wiki/Customer-Consent)
 * [Workflows](https://github.com/kangaroorewards/api-docs/wiki#workflows)
