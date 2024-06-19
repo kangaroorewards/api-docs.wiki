@@ -25,11 +25,17 @@ export APPLICATION_KEY="YOUR_APPLICATION_KEY_HERE"
 
 ### Step 2: Obtain the QR Code Information
 
-Use a QR code scanner to scan the sale receipt. The scanner should provide an encrypted string, which represents the QR code information.
+Use a QR code scanner or a mobile app with a QR code scanner built in to scan the sale receipt. The scanner should provide an encrypted string, which represents the QR code information.
 
 ### Step 3: Make a POST Request to Create a Transaction
 
 Use the encrypted QR code information and make a POST request to the Kangaroo Rewards API to create a transaction. Replace the placeholder values with actual data.
+
+Create a JSON object containing the following data:
+
+`intent`: Set to "qr_code" to indicate that the transaction is being created based on a QR code scan.<br>
+`customer`: This is a nested object containing the id of the customer associated with the transaction.<br>
+`qr_code_info`: The encrypted string obtained from decoding the QR code.<br>
 
 ```bash
 curl --request POST \
