@@ -102,4 +102,7 @@ In this tutorial, we covered how to create transactions based on QR code scannin
 - Verify that the encrypted QR code information is correctly obtained and formatted.
 - Ensure your Access Token is correct, has not expired, and has the necessary permissions (401 Unauthorized error).
 - For 400 Bad Request errors, check if the `qr_code_info` parameter is correctly decoded.
+- Missing or incorrect fields after decrypting the QR code. Verify that the decryption process is working correctly, and the resulting string is in the expected format. Inspect decrypted string, by examining the decrypted string to identify any missing or incorrect fields.
+- Expired QR Codes. Check the expiration date of the QR code to ensure it has not expired. If the code has expired, update the expiration date or generate a new QR code with a valid expiration date.
+- Codes that have already been scanned. If the code has already been scanned, the API will return an error.
 - Review the error messages returned by the API for clues on what went wrong.
