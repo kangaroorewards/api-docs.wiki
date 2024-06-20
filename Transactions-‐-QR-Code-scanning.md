@@ -47,7 +47,8 @@ Here are the steps to encrypt and encode the QR Code:
 2. Encrypt the JSON string from the step 1 with  AES-256-CBC algorithm, with a key and IV, both base64 encoded
 3. Generate a QR Code with the result from step 2. You can use any QR Code library or a specialized website, for example: [qr.io](https://qr.io/).
 
-You can find a working example [here](https://laravelplayground.com/#/snippets/336098b1-dc7e-4659-b8b4-77aeb19e3b9d)
+You can find a working example [here](https://laravelplayground.com/#/snippets/336098b1-dc7e-4659-b8b4-77aeb19e3b9d). 
+PHP and Bash code sample [here](https://gist.github.com/kangaroodev/aec065ebc4fed84d116472c70b2ef856)
 
 ### Step 2: Set up your environment
 
