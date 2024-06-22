@@ -25,7 +25,7 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 
 ## Business Rules
 
-[Modifying Business Rules](https://github.com/kangaroorewards/api-docs/wiki/Modifying-Business-Rules)
+[Modifying Business Rules](https://github.com/kangaroorewards/api-docs/wiki/Business-Rules-%E2%80%90-Modifying-Business-Rules)
 
 ## Customers
 
