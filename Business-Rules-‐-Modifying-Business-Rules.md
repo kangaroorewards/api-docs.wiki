@@ -15,7 +15,7 @@ Certain business rules can be updated through the API. This tutorial will provid
 ## Update the business rules
 
 ### 1. Authentication
-Get an access token or refresh an existing one as explained [here](https://github.com/kangaroorewards/api-docs/wiki/Implement-authentication). With the access token, you can start making API calls.
+Get an access token or refresh an existing one as explained [here](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication). With the access token, you can start making API calls.
 
 ### 2. Make a request to the API endpoint using cURL
 
