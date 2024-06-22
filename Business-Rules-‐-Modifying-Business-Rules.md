@@ -10,7 +10,7 @@ Certain business rules can be updated through the API. This tutorial will provid
 * A registered business account with Kangaroo Rewards.
 * An API client like Postman or cURL installed.
 * [An OAuth2 App registered with Kangaroo Rewards](https://github.com/kangaroorewards/api-docs/wiki/Register-an-app-with-Kangaroo-Rewards)
-* [A valid Access Token](https://github.com/kangaroorewards/api-docs/wiki/Implement-authentication)
+* [A valid Access Token](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 
 ## Update the business rules
 
