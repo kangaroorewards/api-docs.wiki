@@ -2,6 +2,8 @@
 * [Before you begin](https://github.com/kangaroorewards/api-docs/wiki#before-you-begin)
 * [Create an App](https://github.com/kangaroorewards/api-docs/wiki/Register-an-app-with-Kangaroo-Rewards)
 * [Implement Authentication](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
+* [Business Rules](https://github.com/kangaroorewards/api-docs/wiki#Business-Rules)
+  * [Modifying Business Rules](https://github.com/kangaroorewards/api-docs/wiki/Modifying-Business-Rules)
 * [Customers](https://github.com/kangaroorewards/api-docs/wiki#customers)
   * [Customer Consent](https://github.com/kangaroorewards/api-docs/wiki/Customers-%E2%80%90-Customer-Consent)
   * [Delete a Customer](https://github.com/kangaroorewards/api-docs/wiki/Customers-%E2%80%90-Delete-a-Customer)
