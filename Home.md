@@ -23,6 +23,10 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 ## Authentication
 [Implement Authentication](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 
+## Business Rules
+
+[Modifying Business Rules](https://github.com/kangaroorewards/api-docs/wiki/Modifying-Business-Rules)
+
 ## Customers
 
 [Customer Consent](https://github.com/kangaroorewards/api-docs/wiki/Customers-%E2%80%90-Customer-Consent)
