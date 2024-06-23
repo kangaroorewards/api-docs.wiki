@@ -38,6 +38,11 @@ curl -X GET  https://api.kangaroorewards.com/customers/<customer_id>/rewards?rel
 -H "Content-Type: application/json" \
 ```
 
+> **Note**: 
+>- Replace `<access_token>` with the actual access token.
+>- Replace `<X-Application-Key>` with the actual X-Application-Key.
+>- Replace `<cusotmer_id>` with the actual customer id.
+>- When redeeming a redemption catalog item, it must be available at the specified branch.
 
 ### 4. Make a request to the transaction API endpoint using cURL
 
