@@ -28,7 +28,7 @@ curl -X GET https://api.kangaroorewards.com/branches?include=virtual_branch \
 ```
 Loop through the branches in the response to find the eCom branch, which has virtual_branch_flag set to false.
 
-### 2. Make a request to the transactions API endpoint using cURL
+### 3. Make a request to the transactions API endpoint using cURL
 
 ```bash
 curl -X POST https://api.kangaroorewards.com/transactions \
@@ -67,7 +67,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 >- **customer**: At least one of id, email, phone is present in the request.
 >- You will find the ecom_coupon.code from the response, this is the eCom platform's coupon code.
 
-### 3. Handle the response appropriately in your code.
+### 4. Handle the response appropriately in your code.
 
 ## Conclusion
 
