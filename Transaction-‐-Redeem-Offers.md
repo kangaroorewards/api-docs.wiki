@@ -144,6 +144,7 @@ By following this tutorial, redeeming offer will be successfully completed. The 
 - **Official Documentation**: [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
 - **Community Support**: [Kangaroo Rewards Knowledge Base](https://support.kangaroorewards.com/knowledge)
 - **Customer Offers API Reference**: [Customer Offers API Reference](https://api.kangaroorewards.com/docs/business.html#customer-offers-customer-offer-get)
+- **Customer Available Coupons API Reference**: [Customer Available Coupons API Reference](https://api.kangaroorewards.com/docs/business.html#customer-available-coupons-customer-available-coupons-get)
 - **Create Transaction Reference**: [Create Transaction API Reference](https://api.kangaroorewards.com/docs/business.html#transactions-transaction-post)
 
 Feel free to reach out to support if you have any questions or need further assistance.
