@@ -1,4 +1,4 @@
-# Redeem redemption catalog
+# Redeem redemption catalog (Ecom)
 
 In this tutorial, you will learn how to redeem the redemption catalog and get the Ecom integration coupon code through the Kangaroo Rewards API. After the redemption is completed, a new transaction will be created. Currently, this functionality is only applicable to the Shopify integration.
 
