@@ -30,7 +30,14 @@ curl -X GET https://api.kangaroorewards.com/branches?include=virtual_branch \
 Loop through the branches in the response to find the eCom branch, which has virtual_branch_flag set to false.
 
 ### 3. Retrieve the redemption catalogs from the API. 
-[Customer Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#customer-rewards)
+```bash
+curl -X GET  https://api.kangaroorewards.com/customers/<customer_id>/rewards?relationships=branches \
+-H "Authorization: Bearer <access_token>" \
+-H "X-Application-Key: <X-Application-Key>" \
+-H "Accept: application/vnd.kangaroorewards.api.v1+json" \
+-H "Content-Type: application/json" \
+```
+
 
 ### 4. Make a request to the transaction API endpoint using cURL
 
@@ -62,7 +69,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 
 - **intent**: redeem_ecom_coupon
 - **catalog_item.id**: Catalog item ID, get it from step 3. Only can redeem one catalog item at a time.
-- **branch.id**: Branch ID is required and must be a virtual branch. The branch ID that the redemption transaction is associated with.
+- **branch.id**: Branch ID is required and must be a virtual branch. When redeeming a redemption catalog, it must be available at the specified branch.
 - **customer.id**: It’s required if the customer email and phone are not present.
 - **customer.email**: It’s required if the customer id and phone are not present.
 - **customer.phone**: It’s required if the customer id and email are not present.
@@ -83,6 +90,7 @@ By following this tutorial, redeeming redemption catalogs will be successfully c
 - **Official Documentation**: [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
 - **Community Support**: [Kangaroo Rewards Knowledge Base](https://support.kangaroorewards.com/knowledge)
 - **Branches API Reference**: [Branches API Reference](https://api.kangaroorewards.com/docs/business.html#branches-get)
+- **Customer Rewards API Reference**: [Customer Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#customer-rewards)
 - **Create Transaction Reference**: [Create Transaction API Reference](https://api.kangaroorewards.com/docs/business.html#transactions-transaction-post)
 
 Feel free to reach out to support if you have any questions or need further assistance.
