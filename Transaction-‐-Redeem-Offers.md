@@ -91,7 +91,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 
 You can find the coupon id in the response if it's been successfully done.
 
-### 4. Redeem the coupon through the transactions API endpoint using cURL
+### 5. Redeem the coupon through the transactions API endpoint using cURL
 
 ```bash
 curl -X POST https://api.kangaroorewards.com/transactions \
@@ -133,7 +133,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 > **Note**: 
 >- **customer**: At least one of id, email, phone is present in the request.
 
-### 5. Handle the response appropriately in your code.
+### 6. Handle the response appropriately in your code.
 
 ## Conclusion
 
