@@ -68,7 +68,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 > **Note**: 
 > **customer**: At least one of id, email, phone is present in the request.
 
-### 3. Handle the response appropriately in your code.
+### 4. Handle the response appropriately in your code.
 
 ## Conclusion
 
