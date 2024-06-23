@@ -10,6 +10,8 @@
 * [Transactions](https://github.com/kangaroorewards/api-docs/wiki#transactions)
   * [QR Code Transaction](https://github.com/kangaroorewards/api-docs/wiki/Transactions-%E2%80%90-QR-Code-scanning)
   * [Redeem Points Transaction](https://github.com/kangaroorewards/api-docs/wiki/Transaction-%E2%80%90-Redeem-Points)
+  * [Redeem Redemption Catalog](https://github.com/kangaroorewards/api-docs/wiki/Transaction-%E2%80%90-Redeem-Redemption-Catalogs)
+  * [Redeem Offers](https://github.com/kangaroorewards/api-docs/wiki/Transaction-%E2%80%90-Redeem-Offers)
 * [Workflows](https://github.com/kangaroorewards/api-docs/wiki#workflows)
   * [Getting Started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
   * [How to Create](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-How-to-create)
