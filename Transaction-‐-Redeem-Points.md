@@ -20,7 +20,7 @@ Get an access token or refresh an existing one as explained [here](https://githu
 ### 2. Make a request to the API endpoint using cURL
 
 ```bash
-curl -X PATCH https://api.kangaroorewards.com/transactions \
+curl -X POST https://api.kangaroorewards.com/transactions \
 -H "Authorization: Bearer <access_token>" \
 -H "X-Application-Key: <X-Application-Key>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
