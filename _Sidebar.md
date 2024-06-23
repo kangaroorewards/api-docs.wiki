@@ -18,3 +18,5 @@
 * [Workflows](https://github.com/kangaroorewards/api-docs/wiki#workflows)
   * [Getting Started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
   * [How to Create](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-How-to-create)
+* [Integrations](https://github.com/kangaroorewards/api-docs/wiki#integrations)
+  * [Connect Integrations](https://github.com/kangaroorewards/api-docs/wiki/Integration-%E2%80%90-Connect-Integrations)
