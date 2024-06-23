@@ -27,7 +27,7 @@ curl -X GET https://api.kangaroorewards.com/branches?include=virtual_branch \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
 -H "Content-Type: application/json" \
 ```
-Loop through the branches in the response to find the eCom branch, which has virtual_branch_flag set to false.
+Loop through the branches in the response to find the eCom branch, which has virtual_branch_flag set to true.
 
 ### 3. Retrieve the redemption catalogs from the API. 
 ```bash
