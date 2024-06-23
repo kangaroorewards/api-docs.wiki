@@ -17,7 +17,8 @@ In this tutorial, you will learn how to redeem the redemption catalogs through t
 ### 1. Authentication
 Get an access token or refresh an existing one as explained [here](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication). With the access token, you can start making API calls.
 
-### 2. Retrieve the catalog item ID from the API. [Customer Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#customer-rewards)
+### 2. Retrieve the redemption catalogs from the API. 
+[Customer Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#customer-rewards)
 
 ### 3. Make a request to the API endpoint using cURL
 
@@ -65,7 +66,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 
 
 > **Note**: 
-- **customer**: At least one of id, email, phone is present in the request.
+> **customer**: At least one of id, email, phone is present in the request.
 
 ### 3. Handle the response appropriately in your code.
 
