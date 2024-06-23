@@ -18,7 +18,18 @@ In this tutorial, you will learn how to redeem the redemption catalogs through t
 Get an access token or refresh an existing one as explained [here](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication). With the access token, you can start making API calls.
 
 ### 2. Retrieve the redemption catalogs from the API. 
-[Customer Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#customer-rewards)
+```bash
+curl -X GET  https://api.kangaroorewards.com/customers/<customer_id>/rewards \
+-H "Authorization: Bearer <access_token>" \
+-H "X-Application-Key: <X-Application-Key>" \
+-H "Accept: application/vnd.kangaroorewards.api.v1+json" \
+-H "Content-Type: application/json" \
+```
+
+> **Note**: 
+>- Replace `<access_token>` with the actual access token.
+>- Replace `<X-Application-Key>` with the actual X-Application-Key.
+>- Replace `<cusotmer_id>` with the actual customer id.
 
 ### 3. Make a request to the API endpoint using cURL
 
@@ -78,6 +89,7 @@ By following this tutorial, redeeming redemption catalogs will be successfully c
 
 - **Official Documentation**: [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
 - **Community Support**: [Kangaroo Rewards Knowledge Base](https://support.kangaroorewards.com/knowledge)
+- **Customer Rewards API Reference**: [Customer Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#customer-rewards)
 - **Create Transaction Reference**: [Create Transaction API Reference](https://api.kangaroorewards.com/docs/business.html#transactions-transaction-post)
 
 Feel free to reach out to support if you have any questions or need further assistance.
