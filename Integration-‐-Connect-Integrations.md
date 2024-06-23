@@ -1,6 +1,6 @@
 # Connect integrations
 
-In this tutorial, you will learn how to create and connect an integration to your business through Kangaroo Rewards API.
+In this tutorial, you will learn how to create and connect an integration to your business through the Kangaroo Rewards API. The integration can only be connected to the virtual branch. The same integration account can be connected to multiple virtual branches, with each location/store/subaccount connected to one branch.
 
 **Objective:** Learn how to create and connect an integration for your business.
 
