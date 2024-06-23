@@ -22,8 +22,10 @@ In this tutorial, you will learn how to redeem the offer through the Kangaroo Re
 ### 1. Authentication
 Get an access token or refresh an existing one as explained [here](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication). With the access token, you can start making API calls.
 
-### 2. Retrieve the offer and coupons from the API.
-```curl -X GET  https://api.kangaroorewards.com/customers/<customer_id>/offers?include=offers.coupon' \
+### 2. Get the offers from the API.
+
+```bash
+curl -X GET  https://api.kangaroorewards.com/customers/<customer_id>/offers \
 -H "Authorization: Bearer <access_token>" \
 -H "X-Application-Key: <X-Application-Key>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
@@ -34,9 +36,62 @@ Get an access token or refresh an existing one as explained [here](https://githu
 >- Replace `<X-Application-Key>` with the actual X-Application-Key.
 >- Replace `<cusotmer_id>` with the actual customer id.
 
-In the response, you can find the coupon object if the offer is basic offer.
+### 3. Retrieve the available coupons from the API.
+```bash
+curl -X GET  https://api.kangaroorewards.com/customers/<customer_id>/available-coupons \
+-H "Authorization: Bearer <access_token>" \
+-H "X-Application-Key: <X-Application-Key>" \
+-H "Accept: application/vnd.kangaroorewards.api.v1+json" \
+-H "Content-Type: application/json" \
+```
+> **Note**: 
+>- Replace `<access_token>` with the actual access token.
+>- Replace `<X-Application-Key>` with the actual X-Application-Key.
+>- Replace `<cusotmer_id>` with the actual customer id.
 
-### 3. Make a request to the transactions API endpoint using cURL
+In the response, you can get the available coupons and the coupon's offer id.
+
+### 4. If there is no coupon for the offer, then get the offer's coupon through the transactions API endpoint using cURL
+
+```bash
+curl -X POST https://api.kangaroorewards.com/transactions \
+-H "Authorization: Bearer <access_token>" \
+-H "X-Application-Key: <X-Application-Key>" \
+-H "Accept: application/vnd.kangaroorewards.api.v1+json" \
+-H "Content-Type: application/json" \
+-D “{
+	"intent": "get_coupon",
+	"offer": {
+		"id": 2305
+	},
+	"branch": {
+		"id": "11eb82ae6d3f1ec4b847e2865c66d9cc"
+	},
+	"customer": {
+		"id": "11eea0e1e994d24d9fede2865c66d9cc"
+	}
+}'
+”
+```
+> **Note**: 
+>- Replace `<access_token>` with the actual access token.
+>- Replace `<X-Application-Key>` with the actual X-Application-Key.
+>- Replace `<cusotmer_id>` with the actual customer id.
+
+- **intent**: get_coupon
+- **offer.id**: Offer id
+- **branch.id**: Branch ID is optional. The branch ID that the transaction is associated with.
+- **customer.id**: It’s required if the customer email and phone are not present.
+- **customer.email**: It’s required if the customer id and phone are not present.
+- **customer.phone**: It’s required if the customer id and email are not present.
+
+
+> **Note**: 
+- **customer**: At least one of id, email, phone is present in the request.
+
+You can find the coupon id in the response if it's been successfully done.
+
+### 4. Redeem the coupon through the transactions API endpoint using cURL
 
 ```bash
 curl -X POST https://api.kangaroorewards.com/transactions \
@@ -60,8 +115,6 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 	}
 }'
 ”
-
-
 ```
 
 > **Note**: 
@@ -69,8 +122,8 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 >- Replace `<X-Application-Key>` with the actual X-Application-Key.
 
 - **intent**: claim_coupon
-- **offer.id**: Offer id, get it from the step 2.
-- **couon.id**: Coupon id, get it from the step 2.
+- **offer.id**: Offer id.
+- **couon.id**: Coupon id.
 - **branch.id**: Branch ID is optional. The branch ID that the transaction is associated with.
 - **customer.id**: It’s required if the customer email and phone are not present.
 - **customer.email**: It’s required if the customer id and phone are not present.
@@ -78,9 +131,9 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 
 
 > **Note**: 
-- **customer**: At least one of id, email, phone is present in the request.
+>- **customer**: At least one of id, email, phone is present in the request.
 
-### 4. Handle the response appropriately in your code.
+### 5. Handle the response appropriately in your code.
 
 ## Conclusion
 
