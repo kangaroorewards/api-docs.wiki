@@ -33,6 +33,10 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 
 [Delete a Customer](https://github.com/kangaroorewards/api-docs/wiki/Customers-%E2%80%90-Delete-a-Customer)
 
+## Customer CRM Fields
+
+[Retrieve Customer CRM Fields](https://github.com/kangaroorewards/api-docs/wiki/Customer-CRM-Fields-%E2%80%90-List)
+
 ## Transactions
 
 [QR Code Transaction](https://github.com/kangaroorewards/api-docs/wiki/Transactions-%E2%80%90-QR-Code-scanning)
