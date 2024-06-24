@@ -24,7 +24,7 @@ export APPLICATION_KEY="YOUR_APPLICATION_KEY_HERE"
 
 For instructions on issuing an access token, please refer to [this tutorial link.](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 
-### Step 2: List Product Rewards
+### Step 2: List product rewards
 
 To retrieve a list of product rewards, make a GET request to the appropriate endpoint, including the necessary information.
 
@@ -36,7 +36,7 @@ curl -X GET "https://api.kangaroorewards.com/product-rewards" \
 -H "Content-Type: application/json" \
 ```
 
-### Step 3: Include Relationships in the Response (Optional)
+### Step 3: Include relationships in the response (Optional)
 
 You can include additional related data in the response by specifying relationships in the URL. For example, to include product details in the response:
 
@@ -48,7 +48,7 @@ curl -X GET "https://api.kangaroorewards.com/product-rewards?relationships=produ
 -H "Content-Type: application/json"
 ```
 
-### Step 4: Use Filters to Refine Your Query (Optional)
+### Step 4: Use filters to refine your query (Optional)
 
 You can apply filters to the query string to retrieve specific products. The only applicable filter at the moment is the product SKU:
 
@@ -60,7 +60,7 @@ curl -X GET "https://api.kangaroorewards.com/product-rewards?relationships=produ
 -H "Content-Type: application/json"
 ```
 
-### Step 5: Understanding the Response
+### Step 5: Understanding the response
 
 The response will contain a list of product rewards with various attributes. Here's an example response and an explanation of each attribute:
 
