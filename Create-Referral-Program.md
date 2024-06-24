@@ -31,7 +31,7 @@ To create a referral program, make a POST request to the appropriate endpoint, i
 > Note: When creating a new referral program, the previous active referral program will be deactivated, and the new one will be enabled.
 
 ```bash
-curl -X GET "https://api.kangaroorewards.com/referral-programs" \
+curl -X POST "https://api.kangaroorewards.com/referral-programs" \
 -H "Authorization: Bearer <ACCESS_KEY>" \
 -H "X-Application-Key: <APPLICATION_KEY>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json;" \
