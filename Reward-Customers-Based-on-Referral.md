@@ -1,4 +1,4 @@
-## Reward Customers Through Referral
+## Reward Customers Based on Referral
 
 In this tutorial, you will learn how to reward the referred and referee customers through the Kangaroo Rewards API.
 
