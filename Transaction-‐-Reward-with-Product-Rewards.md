@@ -47,7 +47,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 -H "X-Application-Key: <X-Application-Key>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
 -H "Content-Type: application/json" \
--D '{
+-d '{
 	"intent": "reward",
 	"amount": 50.55,
 	"branch": {
