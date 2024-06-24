@@ -40,7 +40,42 @@ curl -X GET "https://api.kangaroorewards.com/customers/11eb5b4433edf7bfaaffb42e9
 -H "Content-Type: application/json" \
 ```
 
-### Step 3: Update customer CRM fields
+### Step 3: Optional - Retrieve the tags list
+
+You can optionally perform the following step if you want to update the tags for the customer. First, list the available tags in our system and retrieve the name attribute from the list object that should be added in the CRM fields.
+
+#### Request
+
+```bash
+curl -X GET "https://api.kangaroorewards.com/tags" \
+-H "Authorization: Bearer <ACCESS_KEY>" \
+-H "X-Application-Key: <APPLICATION_KEY>" \
+-H "Accept: application/vnd.kangaroorewards.api.v1+json;" \
+-H "Content-Type: application/json" \
+```
+#### Response
+```json
+{
+  "data": [
+    {
+      "id": 247,
+      "name": "Red tag",
+      "abbreviation": "RT",
+      "color": "#0000ff",
+      "created_at": "2024-01-01T07:27:13+00:00"
+    },
+    {
+      "id": 246,
+      "name": "Black tag",
+      "abbreviation": "BT",
+      "color": "#0000ff",
+      "created_at": "2024-01-01T15:03:37+00:00"
+    }
+  ]
+}
+```
+
+### Step 4: Update customer CRM fields
 
 To update the customer's CRM fields, make a PATCH request to the appropriate endpoint, including the necessary information
 
@@ -82,7 +117,7 @@ curl -X PATCH "https://api.kangaroorewards.com/customers/11eb5b4433edf7bfaaffb42
 * **tags.tag_name**: string
 
 
-### Step 4: Handle the response appropriately in your code
+### Step 5: Handle the response appropriately in your code
 
 ```json
 {
@@ -209,7 +244,7 @@ curl -X PATCH "https://api.kangaroorewards.com/customers/11eb5b4433edf7bfaaffb42
 ```
 
 ## Summary
-In this tutorial, we demonstrated how update the customer CRM fields using the Kangaroo Rewards API. We provided a step-by-step guide on how to make a call to our API endpoint and what are the attributes needed.
+In this tutorial, we demonstrated how to update the customer CRM fields using the Kangaroo Rewards API. We provided a step-by-step guide on how to make a call to our API endpoint and what are the attributes needed.
 
 ## Additional Resources
 - [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
