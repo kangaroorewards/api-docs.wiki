@@ -31,8 +31,8 @@ To retrieve a list of product rewards, make a GET request to the appropriate end
 
 ```bash
 curl -X GET "https://api.kangaroorewards.com/product-rewards" \
--H "Authorization: Bearer $ACCESS_KEY" \
--H "X-Application-Key: $APPLICATION_KEY" \
+-H "Authorization: Bearer <ACCESS_KEY>" \
+-H "X-Application-Key: <APPLICATION_KEY>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json;" \
 -H "Content-Type: application/json" \
 ```
