@@ -209,13 +209,14 @@ curl -X PATCH "https://api.kangaroorewards.com/customers/11eb5b4433edf7bfaaffb42
 ```
 
 ## Summary
-In this tutorial, we demonstrated how retrieve the customer CRM fields using the Kangaroo Rewards API. We provided a step-by-step guide on how to make a call to our API endpoint.
+In this tutorial, we demonstrated how update the customer CRM fields using the Kangaroo Rewards API. We provided a step-by-step guide on how to make a call to our API endpoint and what are the attributes needed.
 
 ## Additional Resources
 - [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
 - [Implement Authentication](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)
 - [Access Kangaroo API](https://api.kangaroorewards.com/docs/business.html#header-access-kangaroo-rewards-rest-api)
 - [List Customer CRM Fields](https://api.kangaroorewards.com/docs/business.html#customer-crm-fields-customer-crm-fields-collection-get)
+- [Update Customer CRM Fields](https://api.kangaroorewards.com/docs/business.html#customer-crm-fields-customer-crm-fields-collection-patch)
 - [cURL](https://curl.se/)
 
 ## Troubleshooting
