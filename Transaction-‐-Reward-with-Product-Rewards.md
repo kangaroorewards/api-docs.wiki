@@ -98,3 +98,40 @@ In this tutorial, we explored how to retrieve and prepare product reward IDs by 
 - Check the API endpoint URLs for any typos.
 - Double check all the required headers are present including Content-Type and Accept.
 - Review the error messages returned by the API for clues on what went wrong.
+
+**Below are examples of errors and explanations for why they occurred**
+***
+
+
+
+1. **401 - Unauthorized:** This error occurs when the access token is invalid or when the access token is associated with a different scope than required, such as regular user access.
+
+```json
+{
+  "error": {
+    "message": "Unauthenticated.",
+    "description": "Unauthenticated.",
+    "status_code": 401,
+    "link": "https://api.kangaroorewards.com/docs"
+  }
+}
+```
+
+2. **422 - Unprocessable entity:** This error indicates that there are missing required variables or some values are not valid. For example, the amount field is required when none of points or visits are present. Similarly, the points field is required when none of amount or visits are present. Additionally, the visits field is required when none of amount or points are present. Lastly, the selected product_rewards ID is invalid.
+
+```json
+{
+  "amount": [
+    "The amount field is required when none of points / visits are present."
+  ],
+  "points": [
+    "The points field is required when none of amount / visits are present."
+  ],
+  "visits": [
+    "The visits field is required when none of amount / points are present."
+  ],
+  "product_rewards.0.id": [
+    "The selected product_rewards.0.id is invalid."
+  ]
+}
+```
