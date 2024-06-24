@@ -49,6 +49,8 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 
 [Redeem Offers (Ecom)](https://github.com/kangaroorewards/api-docs/wiki/Transaction-%E2%80%90-Redeem-Offer-(Ecom))
 
+## Product Rewards (A La Carte)
+
 ## Workflows
 
 [Getting-started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
