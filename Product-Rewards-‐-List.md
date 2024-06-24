@@ -46,7 +46,7 @@ curl -X GET "https://api.kangaroorewards.com/product-rewards?relationships=produ
 -H "Content-Type: application/json"
 ```
 
-### Step 4: Use Filters to Refine Your Query
+### Step 4: Use Filters to Refine Your Query (Optional)
 
 You can apply filters to the query string to retrieve specific products. The only applicable filter at the moment is the product SKU:
 
