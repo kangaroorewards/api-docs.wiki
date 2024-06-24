@@ -1,4 +1,4 @@
-# Reward Transaction Based on Product Rewards
+# Reward Transaction with Attaching Product Rewards
 
 In this tutorial, you will learn how to reward the customer with attaching product rewards through the Kangaroo Rewards API. After the reward is completed, a new transaction will be created.
 
