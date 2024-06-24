@@ -78,6 +78,8 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 - **customer.email**: It’s _required_ if the customer id and phone are not present.
 - **customer.phone**: It’s _required_ if the customer id and email are not present.
 - **product_rewards**: List of product reward IDs and their quantity _(required)_.
+- **product_reward.id**: This field is _required_ and represents the product reward ID. It should be fetched from the product rewards object. Each product reward object has a unique ID, which should be utilized here.
+- **product_reward.quantity**: This field determines the quantity of the product reward item purchased and is _required_.
 
 ### Step 4: Handle the response appropriately in your code.
 
