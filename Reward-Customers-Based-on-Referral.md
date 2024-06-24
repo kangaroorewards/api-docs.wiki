@@ -29,7 +29,7 @@ For instructions on issuing an access token, please refer to [this tutorial link
 To create a new customer with including the referral details, make a POST request to the appropriate endpoint, including the necessary information.
 
 ```bash
-curl -X GET "https://api.kangaroorewards.com/customers" \
+curl -X POST "https://api.kangaroorewards.com/customers" \
 -H "Authorization: Bearer <ACCESS_KEY>" \
 -H "X-Application-Key: <APPLICATION_KEY>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json;" \
@@ -57,7 +57,7 @@ curl -X GET "https://api.kangaroorewards.com/customers" \
 To create a referral-reward transaction for the referred customer, make a POST request to the appropriate endpoint, including the necessary information.
 
 ```bash
-curl -X GET "https://api.kangaroorewards.com/transactions" \
+curl -X POST "https://api.kangaroorewards.com/transactions" \
 -H "Authorization: Bearer <ACCESS_KEY>" \
 -H "X-Application-Key: <APPLICATION_KEY>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json;" \
