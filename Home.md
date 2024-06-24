@@ -58,7 +58,7 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 ## Referrals
 [Create Referral Program](https://github.com/kangaroorewards/api-docs/wiki/Create-Referral-Program)
 
-[Create and Reward Customers via Referrals](https://github.com/kangaroorewards/api-docs/wiki/Reward-Customers-Through-Referral)
+[Create and Reward Customers via Referrals](https://github.com/kangaroorewards/api-docs/wiki/Reward-Customers-Based-on-Referral)
 
 ## Workflows
 
