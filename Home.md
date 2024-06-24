@@ -37,6 +37,8 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 
 [Retrieve Customer CRM Fields](https://github.com/kangaroorewards/api-docs/wiki/Customer-CRM-Fields-%E2%80%90-List)
 
+[Update Customer CRM Fields](https://github.com/kangaroorewards/api-docs/wiki/Customer-CRM-Fields-%E2%80%90-Update)
+
 ## Transactions
 
 [QR Code Transaction](https://github.com/kangaroorewards/api-docs/wiki/Transactions-%E2%80%90-QR-Code-scanning)
