@@ -28,7 +28,7 @@ export APPLICATION_KEY="YOUR_APPLICATION_KEY_HERE"
 
 For instructions on issuing an access token, please refer to [this tutorial link.](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 
-### Step 2: List CRM fields for a customer
+### Step 2: Retrieve CRM fields for a customer
 
 To retrieve the customer's CRM fields, make a GET request to the appropriate endpoint, including the necessary information. Through this call, you can retrieve the CRM `name` attribute from the list object you intend to update for the customer.
 
