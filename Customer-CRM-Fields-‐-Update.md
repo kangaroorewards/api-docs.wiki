@@ -1,4 +1,4 @@
-# Customer CRM Fields - List
+# Customer CRM Fields - Update
 
 In this tutorial, you will learn how to update certain CRM fields for a single customer through the Kangaroo Rewards API.
 
