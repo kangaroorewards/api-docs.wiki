@@ -14,13 +14,15 @@ In this tutorial, we will demonstrate how to retrieve a list of product rewards 
 
 ## Step-by-Step Instructions
 
-### Step 1: Set up your environment
+### Step 1: Set up your environment with issuing an access token
 First, ensure you have your API access key and X-Application-Key from Kangaroo Rewards. This key is necessary for authenticating your API requests.
 
 ```bash
 export ACCESS_KEY="YOUR_ACCESS_KEY_HERE"
 export APPLICATION_KEY="YOUR_APPLICATION_KEY_HERE"
 ```
+
+For instructions on issuing an access token, please refer to [this tutorial link.](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 
 ### Step 2: List Product Rewards
 
