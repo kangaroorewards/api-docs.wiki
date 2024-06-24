@@ -122,3 +122,26 @@ The response will contain a list of product rewards with various attributes. Her
 * **product.terms_conditions:** Any terms and conditions associated with the product (if provided).
 * **product.link:** A link or URL associated with the product (if applicable).
 * **product.product_languages:** An array containing language-specific details of the product, such as title, description, terms_conditions, and link, for different languages supported.
+
+## Summary
+
+By following these steps, you can effectively retrieve and filter product rewards using the Kangaroo Rewards API, as well as understand the detailed information included in the API response.
+
+## Best Practices
+
+- Always store your client secret and access token securely and never expose them in your source code.
+- Handle API responses appropriately, including error handling to manage failed requests.
+- Limit the number of API requests to avoid exceeding your quota.
+
+## Additional Resources
+- [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
+- [Implement Authentication](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)
+- [Access Kangaroo API](https://api.kangaroorewards.com/docs/business.html#header-access-kangaroo-rewards-rest-api)
+- [Product Rewards API Reference](https://api.kangaroorewards.com/docs/business.html#product-rewards-get)
+- [cURL](https://curl.se/)
+
+## Troubleshooting
+- Ensure your Access Token is correct, isn't expired and has the necessary permissions.
+- Check the API endpoint URLs for any typos.
+- Double check all the required headers are present including Content-Type and Accept.
+- Review the error messages returned by the API for clues on what went wrong.
