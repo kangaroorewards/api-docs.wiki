@@ -55,6 +55,9 @@ The employee you authenticate with (specifically the Access Token) and the X-App
 ## Product Rewards (A La Carte)
 [List Product Rewards](https://github.com/kangaroorewards/api-docs/wiki/Product-Rewards-%E2%80%90-List)
 
+## Referrals
+[Create Referral Program](https://github.com/kangaroorewards/api-docs/wiki/Create-Referral-Program)
+
 ## Workflows
 
 [Getting-started](https://github.com/kangaroorewards/api-docs/wiki/Workflows-%E2%80%90-Getting-started)
