@@ -67,8 +67,17 @@ curl -X POST https://api.kangaroorewards.com/transactions \
         }
     ]
 }'
-
 ```
+
+- **intent**: reward _(required)_
+- **amount**: This field is required when none of the points or visits are present.
+- **points**: This field is required when none of the amount or visits are present.
+- **visits**: This field is required when none of the amount or points are present.
+- **branch.id**: The branch ID that the redemption transaction is associated with _(optional)_.
+- **customer.id**: It’s _required_ if the customer email and phone are not present.
+- **customer.email**: It’s _required_ if the customer id and phone are not present.
+- **customer.phone**: It’s _required_ if the customer id and email are not present.
+- **product_rewards**: List of product reward IDs and their quantity _(required)_.
 
 ### Step 4: Handle the response appropriately in your code.
 
