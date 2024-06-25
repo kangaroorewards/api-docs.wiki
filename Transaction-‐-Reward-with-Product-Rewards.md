@@ -2,7 +2,7 @@
 
 In this tutorial, you will learn how to reward the customer with attaching product rewards through the Kangaroo Rewards API. After the reward is completed, a new transaction will be created.
 
-**Objective:** To demonstrate the process of rewarding customers with product rewards via the Kangaroo Rewards API and automatically generating new transactions upon completion.
+**Objective:** To demonstrate the process of rewarding customers with product rewards (A La Carte) via the Kangaroo Rewards API and automatically generating new transactions upon completion.
 
 **Prerequisites:**
 
