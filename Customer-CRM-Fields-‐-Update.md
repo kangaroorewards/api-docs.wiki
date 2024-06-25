@@ -40,7 +40,7 @@ curl -X GET "https://api.kangaroorewards.com/customers/11eb5b4433edf7bfaaffb42e9
 -H "Content-Type: application/json" \
 ```
 
-### Step 3: Optional - Retrieve the tags list
+### Step 3: Retrieve the tags list - Optional
 
 You can optionally perform the following step if you want to update the tags for the customer. First, list the available tags in our system and retrieve the name attribute from the list object that should be added in the CRM fields.
 
