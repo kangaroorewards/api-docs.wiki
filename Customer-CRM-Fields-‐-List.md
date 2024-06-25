@@ -1,6 +1,6 @@
 # Customer CRM Fields - List
 
-In this tutorial, you will learn how to list the CRM fields by a single customer through the Kangaroo Rewards API.
+In this tutorial, you will learn how to list the CRM fields for a single customer through the Kangaroo Rewards API.
 
 **Objective:** To demonstrate the process of listing the customer CRM fields via the Kangaroo Rewards API.
 
