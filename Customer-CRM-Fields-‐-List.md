@@ -166,7 +166,7 @@ curl -X GET "https://api.kangaroorewards.com/customers/11eb5b4433edf7bfaaffb42e9
 ```
 
 ## Summary
-In this tutorial, we demonstrated how retrieve the customer CRM fields using the Kangaroo Rewards API. We provided a step-by-step guide on how to make a call to our API endpoint.
+In this tutorial, we demonstrated how to retrieve the customer CRM fields using the Kangaroo Rewards API. We provided a step-by-step guide on how to make a call to our API endpoint with showing the returned response.
 
 ## Additional Resources
 - [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
