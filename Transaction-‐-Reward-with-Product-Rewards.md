@@ -43,8 +43,8 @@ To create a reward transaction, make a POST request to the appropriate endpoint,
 
 ```bash
 curl -X POST https://api.kangaroorewards.com/transactions \
--H "Authorization: Bearer <access_token>" \
--H "X-Application-Key: <X-Application-Key>" \
+-H "Authorization: Bearer <ACCESS_KEY>" \
+-H "X-Application-Key: <APPLICATION_KEY>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
 -H "Content-Type: application/json" \
 -d '{
