@@ -87,6 +87,12 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 
 In this tutorial, we explored how to retrieve and prepare product reward IDs by listing available options through our API. This process is crucial for effectively managing rewards and facilitating transactions for customers. By leveraging our API, users can seamlessly access and organize product rewards, streamlining the reward issuance process and enhancing customer satisfaction.
 
+## Best Practices
+
+- Always store your client secret and access token securely and never expose them in your source code.
+- Handle API responses appropriately, including error handling to manage failed requests.
+- Limit the number of API requests to avoid exceeding your quota.
+
 ## Additional Resources
 - [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
 - [Implement Authentication](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)
