@@ -75,6 +75,12 @@ Response sample:
 ## Summary
 In this tutorial, we demonstrated how to create a referral program using the Kangaroo Rewards API. We provided a step-by-step guide, including how to set up referral details. Additionally, we highlighted that modifying the email template must be done exclusively through the Kangaroo business portal. By following these instructions, users can efficiently manage their referral programs.
 
+## Best Practices
+
+- Always store your client secret and access token securely and never expose them in your source code.
+- Handle API responses appropriately, including error handling to manage failed requests.
+- Limit the number of API requests to avoid exceeding your quota.
+
 ## Additional Resources
 - [Kangaroo Rewards API Documentation](https://api.kangaroorewards.com/docs/business.html)
 - [Implement Authentication](https://api.kangaroorewards.com/docs/business.html#header-implement-authentication)
