@@ -67,7 +67,7 @@ curl -X GET "https://api.kangaroorewards.com/customers/11eb5b4433edf7bfaaffb42e9
     {
       "name": "gender",
       "label": "Gender",
-      "value": "female",
+      "value": "male",
       "is_hidden": false,
       "is_required": false,
       "field_type": "select",
