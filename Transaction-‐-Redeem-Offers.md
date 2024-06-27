@@ -59,7 +59,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 -H "X-Application-Key: <X-Application-Key>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
 -H "Content-Type: application/json" \
--D {
+-D '{
 	"intent": "get_coupon",
 	"offer": {
 		"id": 2305
@@ -98,7 +98,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 -H "X-Application-Key: <X-Application-Key>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
 -H "Content-Type: application/json" \
--D {
+-D '{
 	"intent": "claim_coupon",
 	"offer": {
 		"id": 2305
