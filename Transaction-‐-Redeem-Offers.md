@@ -71,7 +71,6 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 		"id": "11eea0e1e994d24d9fede2865c66d9cc"
 	}
 }'
-”
 ```
 > **Note**: 
 >- Replace `<access_token>` with the actual access token.
@@ -99,7 +98,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 -H "X-Application-Key: <X-Application-Key>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
 -H "Content-Type: application/json" \
--D “{
+-D {
 	"intent": "claim_coupon",
 	"offer": {
 		"id": 2305
@@ -114,7 +113,7 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 		"id": "11eea0e1e994d24d9fede2865c66d9cc"
 	}
 }'
-”
+
 ```
 
 > **Note**: 
