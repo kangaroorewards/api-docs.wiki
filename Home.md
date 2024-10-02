@@ -11,11 +11,13 @@ Obtain an Access Token for that employee ([Authentication](https://api.kangaroor
 
 The employee you authenticate with (specifically the Access Token) and the X-Application-Key define the business under which the customers will be created.
 
-[Developers Portal](https://api.kangaroorewards.com/developers/login) 
+Here are some links you will need to follow the tutorials:
 
-[Business Portal](https://kangaroorewards.com/merchant/login?lang=en)
+- [Developers Portal](https://api.kangaroorewards.com/developers/login) 
 
-[API Reference](https://api.kangaroorewards.com/docs/business.html)
+- [Business Portal](https://kangaroorewards.com/merchant/login?lang=en)
+
+- [API Reference](https://api.kangaroorewards.com/docs/business.html)
 
 ## OAuth2 App
 [Register an App with Kangaroo Rewards](https://github.com/kangaroorewards/api-docs/wiki/Register-an-app-with-Kangaroo-Rewards)
