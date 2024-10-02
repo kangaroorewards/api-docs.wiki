@@ -56,8 +56,8 @@ curl -X POST https://integrations.kangarooapis.com/api/v1/integrations \
 >- Replace `<access_token>` with the actual access token.
 >- Replace `<X-Application-Key>` with the actual X-Application-Key.
 
-**name**: The name you wish to give your integration (e.g., "ABC E-commerce").
-**type**: Set to `1` for a POS/Ecommerce integration.
+- **name**: The name you wish to give your integration (e.g., "ABC E-commerce").
+- **type**: Set to `1` for a POS/Ecommerce integration.
 
 This step creates a unique integration ID that will be used later to link the integration to your virtual branch. The response will include the newly created `integration_id`.
 
@@ -66,7 +66,7 @@ This step creates a unique integration ID that will be used later to link the in
 Now, you will link the integration to your virtual branch. For this you'll need some values from the previous steps, `branch_id` and `integration_id` along with some other required attributes.
 
 ```bash
-curl -X POST https://api.kangaroorewards.com/transactions \
+curl -X POST https://integrations.kangarooapis.com/api/v1/branch-links \
 -H "Authorization: Bearer <access_token>" \
 -H "X-Application-Key: <X-Application-Key>" \
 -H "Accept: application/vnd.kangaroorewards.api.v1+json" \
@@ -79,10 +79,28 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 }'
 
 ```
+
+Example response:
+```json
+{
+  "id": 1,
+  "account_id": "string",
+  "shop_id": "string",
+  "store_name": "string",
+  "store_domain": "http://example.com",
+  "integration_id": 1,
+  "branch_id": "string",
+  "created_at": "2019-08-24T14:15:22Z",
+  "enabled": true
+}
+```
+Store the `id` returned in the response in a database or configuration; it is also referred to as the `branch_link_id`.
+
 > **Note**: 
 >- Replace `<access_token>` with the actual access token.
 >- Replace `<X-Application-Key>` with the actual X-Application-Key.
 >- The integration can only be linked to a virtual branch.
+>- The same shop id can only be connected to one branch.
 
 - **account_id**: string, required. The account ID from your POS or eCommerce platform.
 - **shop_id**: string, required. The unique ID of your POS or eCommerce location.
@@ -92,6 +110,8 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 - **branch_id**: string, required. The ID of the virtual branch you retrieved earlier that will be linked to this shop.
 
 Linking the integration to the virtual branch allows the system to associate sales data correctly with the respective branch. This is important for accurate reward transactions and reporting.
+
+Additionally, the `branch_link_id` will be used in future API requests like: Create Sales, Create Transactions, Retrieve Offers and Redemptions etc. 
 
 ### 5. Handle the response appropriately in your code.
 
