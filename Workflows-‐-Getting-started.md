@@ -31,7 +31,7 @@ The response will be a JSON array containing your access token.
 
 ## List All Main Actions
 
-Once you have your access token, you can use it to list all main actions. Here's an example:
+Once you have your access token, you can use it to list all main actions. To list all main actions make a get request to `GET /workflow-main-actions` endpoint. Here's an example:
 
 ```
 curl -X GET https://api.kangaroorewards.com/workflow-main-actions \
@@ -70,7 +70,7 @@ Example response:
 
 ## List All Main Triggers
 
-Once you have your access token, you can use it to list all main triggers. Here's an example:
+Once you have your access token, you can use it to list all main triggers. To list all main triggers, make a get request to `GET /workflow-main-triggers` endpoint.  Here's an example:
 
 ```
 curl -X GET https://api.kangaroorewards.com/workflow-main-triggers\
@@ -142,7 +142,7 @@ Example response:
 
 ## List All Workflows
 
-You can also list all workflows using your access token. Here's an example:
+You can also list all workflows using your access token by making a request to `GET /workflows` endpoint.  Here's an example:
 
 ```
 curl -X GET https://api.kangaroorewards.com/workflows?include=triggers,actions \
@@ -156,7 +156,7 @@ Again, replace <access_token> and <X-Application-Key> with your actual access to
 
 ## Create a Workflow
 
-You can create a new workflow by sending a POST request to the API. Here's an example:
+You can create a new workflow by sending a POST request to the API, `POST /workflows` endpoint. Here's an example:
 
 ```
 curl -X POST https://api.kangaroorewards.com/workflows \
