@@ -16,9 +16,11 @@ In this tutorial, you will learn how to create and connect an integration to you
 ##  Connect integrations
 
 ### 1. Authentication
-Get an access token or refresh an existing one as explained [here](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication). With the access token, you can start making API calls.
+To start, you need an access token. This token authenticates your requests and ensures that your application has permission to access the API. You can obtain it by following the OAuth2 authentication process provided in the [documentation](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication).
 
 ### 2. Get the branch id from the branches API.
+
+You must retrieve the branch ID associated with your virtual branch.
 
 ```bash
 curl -X GET https://integrations.kangarooapis.com/api/v1/branches \
@@ -27,9 +29,16 @@ curl -X GET https://integrations.kangarooapis.com/api/v1/branches \
 -H "Accept: application/json" \
 -H "Content-Type: application/json" \
 ```
-Loop through the branches in the response to find the virtual branch, which has virtual_branch_flag set to true.
+
+Parameters:
+- `<access_token>`: Replace with your actual access token.
+- `<X-Application-Key>`: Replace with your application key.
+
+The response will list all branches, and you will need to identify the virtual branch where you want to link your integration. Look for the branch with `virtual_branch_flag` set to true.
 
 ### 3. Create an integration 
+
+Next, you will create the integration. An integration must have a name and type.
 
 ```bash
 curl -X POST https://integrations.kangarooapis.com/api/v1/integrations \
@@ -42,15 +51,19 @@ curl -X POST https://integrations.kangarooapis.com/api/v1/integrations \
   "type": 1
 }'
 ```
+
 > **Note**: 
 >- Replace `<access_token>` with the actual access token.
 >- Replace `<X-Application-Key>` with the actual X-Application-Key.
 
-**type**: type:1 Pos/Ecom Integration.
+**name**: The name you wish to give your integration (e.g., "ABC E-commerce").
+**type**: Set to `1` for a POS/Ecommerce integration.
 
-In the response, you can get the newly created integration id.
+This step creates a unique integration ID that will be used later to link the integration to your virtual branch. The response will include the newly created `integration_id`.
 
 ### 4. Link the integration to the virtual branch
+
+Now, you will link the integration to your virtual branch. For this you'll need some values from the previous steps, `branch_id` and `integration_id` along with some other required attributes.
 
 ```bash
 curl -X POST https://api.kangaroorewards.com/transactions \
@@ -71,23 +84,27 @@ curl -X POST https://api.kangaroorewards.com/transactions \
 >- Replace `<X-Application-Key>` with the actual X-Application-Key.
 >- The integration can only be linked to a virtual branch.
 
-- **account_id**: string, required. Account ID from POS or E-com platform.
-- **shop_id**: string, required. POS or Ecom Shop ID (Location).
-- **store_name**: string, optional. Location or store name.
-- **store_domain**: string<uri>. Required for E-comm platforms only.
+- **account_id**: string, required. The account ID from your POS or eCommerce platform.
+- **shop_id**: string, required. The unique ID of your POS or eCommerce location.
+- **store_name**: string, optional. The name of the store or location.
+- **store_domain**: string<uri>. Required for E-commerce platforms only. The domain associated with your eCommerce platform.
 - **integration_id**: Integration id from step 3.
-- **branch_id**: string, required. Virtual Branch ID that will be linked to this shop. 
+- **branch_id**: string, required. The ID of the virtual branch you retrieved earlier that will be linked to this shop.
+
+Linking the integration to the virtual branch allows the system to associate sales data correctly with the respective branch. This is important for accurate reward transactions and reporting.
 
 ### 5. Handle the response appropriately in your code.
 
+Make sure to handle the API response in your code. You should check for success or error messages and take appropriate actions based on the response received.
+
 ## Conclusion
 
-By following this tutorial, your integration will be connected to your business account. Later on, you can pass the sales data to the API. The reward transaction will be associated with the correct branch using the account_id and shop_id.
+By following this tutorial, you will successfully connect your e-commerce/POS platform to your Kangaroo Rewards business account. This setup allows you to pass sales data to the API, ensuring that reward transactions are accurately associated with the correct branch using the account_id and shop_id.
 
 ## Additional Resources
 
 - **Official Documentation**: [Kangaroo Rewards Integration API Documentation](https://kangaroorewards.stoplight.io/docs/integrations-v1/f4e6fa31af431-getting-started)
-- **Community Support**: [Kangaroo Rewards Knowledge Base](https://support.kangaroorewards.com/knowledge)
+- **Knowledge Base**: [Kangaroo Rewards Knowledge Base](https://support.kangaroorewards.com/knowledge)
 - **Branches API Reference**: [Branches API Reference](https://kangaroorewards.stoplight.io/docs/integrations-v1/3525481219cf3-list-branches)
 - **Integration API Reference**: [Integration API Reference](https://kangaroorewards.stoplight.io/docs/integrations-v1/b2207c1eb1dd9-create-new-integration)
 - **Branch Link API Reference**: [Branch Link API Reference](https://kangaroorewards.stoplight.io/docs/integrations-v1/8221b4ef1081a-create-branch-link)
