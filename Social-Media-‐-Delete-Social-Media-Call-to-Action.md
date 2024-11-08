@@ -26,7 +26,7 @@ For instructions on issuing an access token, please refer to [this tutorial link
 
 ### Step 20: Get Social Media Call to Action List
 
-To get the list of created Social Media Call to Action, make a POST request to the appropriate endpoint, including the necessary information.
+To get the list of created Social Media Call to Action, make a GET request to the appropriate endpoint, including the necessary information.
 
 ```bash
 curl -X GET "https://api.kangaroorewards.com/call-to-actions" \
