@@ -51,7 +51,7 @@ curl -X GET  https://api.kangaroorewards.com/customers/<customer_id>/available-c
 
 In the response, you can get the available coupons and the coupon's offer id.
 
-### 4. If there is no coupon for the offer, then get the offer's coupon through the transactions API endpoint using cURL
+### 4. If there is no coupon for the offer, assign the offer's coupon to the customer through the transactions API endpoint using cURL
 
 ```bash
 curl -X POST https://api.kangaroorewards.com/transactions \
