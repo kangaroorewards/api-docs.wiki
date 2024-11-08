@@ -21,4 +21,4 @@
 * [Integrations](https://github.com/kangaroorewards/api-docs/wiki#integrations)
   * [Connect Integrations](https://github.com/kangaroorewards/api-docs/wiki/Integration-%E2%80%90-Connect-Integrations)
 * [Social Media](https://github.com/kangaroorewards/api-docs/wiki/Social-Media)
-  * [Create Social Media Call to Action](https://github.com/kangaroorewards/api-docs/wiki/Social-Media#create-social-media-call-to-action)
+  * [Create Social Media Call to Action](https://github.com/kangaroorewards/api-docs/wiki/Social-Media-%E2%80%90-Create-Social-Media-Call-to-Action)
