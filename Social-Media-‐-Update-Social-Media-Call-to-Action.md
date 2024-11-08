@@ -1,8 +1,8 @@
-# Create Social Media Call to Action
+# Update Social Media Call to Action
 
-In this tutorial, you will learn how to create a social media call to action through the Kangaroo Rewards API.
+In this tutorial, you will learn how to update a social media call to action through the Kangaroo Rewards API.
 
-**Objective:** To demonstrate the process of creating a social media call to action via the Kangaroo Rewards API.
+**Objective:** To demonstrate the process of updating a social media call to action via the Kangaroo Rewards API.
 
 **Prerequisites:**
 
