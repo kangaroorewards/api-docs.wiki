@@ -1,8 +1,8 @@
 # Create Social Media Call to Action
 
-In this tutorial, you will learn how to create a Social Media Call to Action Reward through the Kangaroo Rewards API.
+In this tutorial, you will learn how to create a social media call to action through the Kangaroo Rewards API.
 
-**Objective:** To demonstrate the process of creating a Social Media rewarding Call to Action via the Kangaroo Rewards API.
+**Objective:** To demonstrate the process of creating a social media call to action via the Kangaroo Rewards API.
 
 **Prerequisites:**
 
@@ -24,10 +24,10 @@ export APPLICATION_KEY="YOUR_APPLICATION_KEY_HERE"
 
 For instructions on issuing an access token, please refer to [this tutorial link.](https://github.com/kangaroorewards/api-docs/wiki/Implement-OAuth2-Authentication)
 
-### Step 2: Create a Call to Action
+### Step 2: Create a Social Media Call to Action
 
-To create a Social Media Call to Action, make a POST request to the appropriate endpoint, including the necessary information.
-> Note: You can only have one active Social Media CTA per unique Social Media **action_id**.
+To create a Create Social Media CTA, make a POST request to the appropriate endpoint, including the necessary information.
+> Note: You can only have one Social Media Call to Action active per Social Media platform **action_id**.
 
 ```bash
 curl -X POST "https://api.kangaroorewards.com/call-to-actions" \
@@ -37,12 +37,12 @@ curl -X POST "https://api.kangaroorewards.com/call-to-actions" \
 -H "Content-Type: application/json" \
 -d '{
   "action_id": 4,
-  "points": 100
+  "points": 10
 }'
 ```
 
-* **action_id**: _Required_ - The ID of the Social Media platform tied to the created Call to Action.
-* **points**: _Required_ - Number of points to reward to the customer for performing the Social Media Call to Action.
+* **action_id**: _Required_ - The call to action platform ID associated to the desired Social Media Platform.
+* **points**: _Required_ - The amount of points to reward for the desired social media CTA.
 
 ### Step 3: Handle the response appropriately in your code.
 Response sample:
@@ -50,9 +50,9 @@ Response sample:
 ```json
 {
   "data": {
-    "id": 488,
+    "id": 1,
     "enabled": true,
-    "points": 100,
+    "points": 10,
     "result_freq": null,
     "result_count": 0,
     "action_freq": null,
@@ -60,13 +60,13 @@ Response sample:
     "action_duration_min": 0,
     "action_duration_unit": null,
     "conditions": null,
-    "action_id": 4
+    "action_id": 4,
   }
 }
 ```
 
 ## Summary
-In this tutorial, we demonstrated how to create a Social Media Call to Action using the Kangaroo Rewards API. We provided a step-by-step guide, including how to set up rewarding points. Additionally, we highlighted that there can only be one active Call to Action per Social Media platform ID. By following these instructions, users can efficiently manage their Social Media Call to Action events.
+In this tutorial, we demonstrated how to create a social media call to action using the Kangaroo Rewards API. We provided a step-by-step guide, including how to set up the amount of points to reward for the desired social media platform. Additionally, we highlighted that the business can only have one active social media call to action per connected social media platform. By following these instructions, users can efficiently manage their Social media Call to Action events.
 
 ## Best Practices
 
