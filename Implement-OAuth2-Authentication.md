@@ -97,7 +97,7 @@ With the access token, you can now make authenticated API calls.
 Use the following cURL command to make an authenticated request:
 
 ```bash
-curl -X GET "https://api.kangaroorewards.comm/customers" \
+curl -X GET "https://api.kangaroorewards.com/customers" \
 -H "Accept: Bearer application/vnd.kangaroorewards.api.v1+json;" \
 -H "Content-Type: application/json; charset=UTF-8" \
 -H "X-Application-Key: Bearer YOUR_APPLICATION_KEY" \
@@ -175,7 +175,7 @@ With the access token, you can now make authenticated API calls.
 Use the following cURL command to make an authenticated request:
 
 ```bash
-curl -X GET "https://api.kangaroorewards.comm/customers" \
+curl -X GET "https://api.kangaroorewards.com/customers" \
 -H "Accept: Bearer application/vnd.kangaroorewards.api.v1+json;" \
 -H "Content-Type: application/json; charset=UTF-8" \
 -H "X-Application-Key: Bearer YOUR_APPLICATION_KEY" \
